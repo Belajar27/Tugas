@@ -1,0 +1,6 @@
+{
+  "name": "PT. Sorong Energi Tbk.",
+  "description": "Situs web profil perusahaan PT. Sorong Energi Tbk. dengan informasi bisnis, tata kelola, berita, karier, kontak, dan panel administrasi terintegrasi Supabase.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
